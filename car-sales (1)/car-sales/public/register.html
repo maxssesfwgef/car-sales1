@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Car Sales — Register</title>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+
+  <header>
+    <h1>&#9651; CAR<span style="color:var(--accent)">SALES</span></h1>
+    <nav id="auth-nav"></nav>
+  </header>
+
+  <main>
+    <p class="page-title">// create account</p>
+
+    <div class="form-card auth-card">
+      <h2>Register</h2>
+
+      <div id="status" class="status"></div>
+
+      <label>Full Name
+        <input type="text" id="name" placeholder="John Doe" autocomplete="name"/>
+      </label>
+
+      <label>Email
+        <input type="email" id="email" placeholder="you@example.com" autocomplete="email"/>
+      </label>
+
+      <label>Password <small style="color:var(--text-dim);font-size:0.65rem">(min. 6 characters)</small>
+        <input type="password" id="password" placeholder="••••••••" autocomplete="new-password"/>
+      </label>
+
+      <button type="button" id="register-btn">Create Account</button>
+
+      <p class="auth-switch">Already have an account? <a href="/login">Sign in</a></p>
+    </div>
+  </main>
+
+  <script src="/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Car Sales — Admin</title>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+
+  <header>
+    <h1>&#9651; CAR<span style="color:var(--accent)">SALES</span></h1>
+    <nav id="auth-nav"></nav>
+  </header>
+
+  <main>
+    <p class="page-title">// admin — add new listing</p>
+
+    <div id="status" class="status"></div>
+
+    <div class="form-card">
+      <h2>New Listing</h2>
+
+      <label>Make
+        <input type="text" id="make" placeholder="Mercedes-Benz"/>
+      </label>
+
+      <label>Model
+        <input type="text" id="model" placeholder="Atego 1223"/>
+      </label>
+
+      <label>Year
+        <input type="number" id="year" placeholder="2019" min="1900" max="2026"/>
+      </label>
+
+      <label>Price (USD)
+        <input type="number" id="price" placeholder="35000" min="0"/>
+      </label>
+
+      <label>Mileage (km)
+        <input type="number" id="mileage" placeholder="120000" min="0"/>
+      </label>
+
+      <label>Category
+        <select id="category">
+          <option value="passenger">Passenger</option>
+          <option value="commercial">Commercial</option>
+          <option value="suv">SUV</option>
+          <option value="minivan">Minivan</option>
+          <option value="truck">Truck</option>
+          <option value="bus">Bus</option>
+        </select>
+      </label>
+
+      <label>Fuel Type
+        <select id="fuelType">
+          <option value="diesel">Diesel</option>
+          <option value="petrol">Petrol</option>
+          <option value="electric">Electric</option>
+          <option value="hybrid">Hybrid</option>
+          <option value="gas">Gas</option>
+        </select>
+      </label>
+
+      <label>Transmission
+        <select id="transmission">
+          <option value="manual">Manual</option>
+          <option value="automatic">Automatic</option>
+          <option value="semi-automatic">Semi-Automatic</option>
+        </select>
+      </label>
+
+      <label>Payload kg <small style="color:var(--text-dim);font-size:0.65rem">(commercial only — leave blank for passenger)</small>
+        <input type="number" id="payload" placeholder="Leave blank if not applicable" min="0"/>
+      </label>
+
+      <label>Description
+        <textarea id="description" rows="3" placeholder="Short description of the vehicle..."></textarea>
+      </label>
+
+      <button type="button" id="submit-btn">+ Add Listing</button>
+    </div>
+  </main>
+
+  <script src="/js/auth.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

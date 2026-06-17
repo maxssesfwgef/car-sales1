@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Car Sales — Login</title>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+
+  <header>
+    <h1>&#9651; CAR<span style="color:var(--accent)">SALES</span></h1>
+    <nav id="auth-nav"></nav>
+  </header>
+
+  <main>
+    <p class="page-title">// sign in</p>
+
+    <div class="form-card auth-card">
+      <h2>Sign In</h2>
+
+      <div id="status" class="status"></div>
+
+      <label>Email
+        <input type="email" id="email" placeholder="you@example.com" autocomplete="email"/>
+      </label>
+
+      <label>Password
+        <input type="password" id="password" placeholder="••••••••" autocomplete="current-password"/>
+      </label>
+
+      <button type="button" id="login-btn">Sign In</button>
+
+      <p class="auth-switch">No account? <a href="/register">Register here</a></p>
+    </div>
+  </main>
+
+  <script src="/js/auth.js"></script>
+</body>
+</html>
